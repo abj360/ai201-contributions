@@ -561,3 +561,20 @@ This contribution taught me that **thoroughness matters in open source**. Findin
 - 6 comprehensive test cases (3 per contribution)
 - 2 lines of code changed (1 per template file)
 - 100% rubric compliance
+
+## WEEK 9: PHASE I - Issue Selection & Understanding (Second Cycle)
+### Why I Chose This Issue (Continuation)
+**Skill Match:**
+Building on my Contribution #1 and #2, I write comprehensive tests that certify the issue exists, validate my fix works, and prevent regression across both repositories.
+
+**Learning Goal:**
+Apply the bug-fixing pattern I mastered in Contribution #1, but this time with added rigor: write comprehensive tests that certify the issue exists, validate my fix works, and prevent regression across both repositories.
+
+**Why This Issue (Second Time):**
+Rather than simply replicating Contribution #2's fix, I approached this with a test-first mindset. I wrote additional unit and integration tests that:
+- Certify the bug exists in the VisualStudio-template codebase
+- Validate that `leeway=0` resolves the issue in this context
+- Verify the fix doesn't break existing functionality
+- Establish regression tests to prevent this pattern from reoccurring in future versions
+
+This demonstrates deeper mastery: not just finding and fixing bugs, but building confidence in fixes through comprehensive testing. The fix mirrors Contribution #1 (`leeway=0`), but the added test suite shows I'm thinking like a maintainer—ensuring code quality and future stability.
